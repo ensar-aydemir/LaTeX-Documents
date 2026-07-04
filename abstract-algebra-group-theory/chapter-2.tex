@@ -1,0 +1,81 @@
+\chapter{Elementary Properties of Group}
+    \section{Identity, Inverses and Their Consequences}
+    Now that we have seen many examples of groups, we wish to find some properties that they share. The definition itself raises some fundamental questions. Every group has an identity. Could a group have more than one? Every group element has an inverse. Could an element have more than one? The examples suggest not. But examples can only suggest. 
+
+
+    {\color{red}“For example” is not proof.}
+
+        \subsection{Fundamental Theorems}
+        One cannot prove that every group has a unique identity by looking at examples, because each example has characteristics that may not apply to every group.\index{unique} We have to focus on properties that all groups share, viewing them as abstract entities instead of using specific examples. The next three theorems illustrate the abstract approach.
+            \subsubsection{Identity}
+            \begin{myTheorem}
+                In a group \(G\), there is only one identity element. (\textbf{Uniqueness of the Identity})
+            \end{myTheorem}
+            \begin{proof}
+                Suppose both \(e\) and \(e'\) are the identities of \(G\). Then,
+                \begin{enumerate}
+                    \item \(ae = a\) for all \(a\) in \(G\)
+                    \item \(e'a = a\) for all \(a\) in \(G\)
+                \end{enumerate}
+                The choices of \(a = e'\) in (part 1) and \(a = e\) in (part 2) yield \(e'e = e'\) and \(e'e = e\). Thus, \(e\) and \(e'\) are both equal to \(e'e\) and so are equal to each other. 
+            \end{proof}
+    
+            \vspace{0.5cm}
+    
+            Because of this theorem, we can clearly speak of “the identity” of a group and denote it by ‘\(e\)’.\index{theorem}
+    
+            \vspace{0.5cm}
+            
+            \begin{myTheorem}
+                In a group \(G\), the right and left cancellation laws hold; that is, \(ba = ca\) implies \(b = c\), and \(ab = ac\) implies \(b = c\). (\textbf{Cancellation})\index{cancellation}
+            \end{myTheorem}
+            \begin{proof}
+                Suppose \(ba = ca\). Let \(a'\) be an inverse of \(a\). Then multiplying on the right by \(a'\) yields \((ba)a' = (ca)a'\). Associativity yields \(b(aa') = c(aa')\). Then \(be = ce\) and, therefore, \(b = c\) as desired. Similarly, one can prove that \(ab = ac\) implies \(b = c\) by multiplying by \(a'\) on the left.
+            \end{proof}
+            \subsubsection{Inverses and Notations}
+            \begin{myTheorem}
+                For each element \(a\) in a group \(G\), there is a \textit{unique} element \(b\) in \(G\) such that \(ab = ba = e\). (\textbf{Uniqueness of Inverses})\index{unique}
+            \end{myTheorem}
+            \begin{proof}
+                Suppose \(b\) and \(c\) are both inverses of \(a\). Then \(ab = e\) and \(ac = e\), so that \(ab = ac\). Canceling the \(a\) on both sides gives \(b = c\), as desired. 
+            \end{proof}
+    
+            \vspace{0.5cm}
+    
+            The inverse of an element \(g\) in a group is denoted by \(g^{-1}\) , a notation that comes from how inverses are written for real numbers under multiplication.\index{inverse} Similarly, when \(n\) is a positive integer, the associative property allows us to use the notation \(g^{n}\) to represent the product\index{associative}
+                \begin{equation}
+                    g.g.g....g \text{ (n factors)}
+                \end{equation}
+    
+            We define \(g^{0} = e\). When n is negative, we define \(g^{n} = (g^{-1})^{|n|}\) (for example, \(g^{-3} = (g^{-1})^{3}\)). Unlike for real numbers, in an abstract group we do not allow non-integer exponents such as \(g^{1/2}\). With this notation, the familiar laws of exponents hold for groups; that is, for all integers \(m\) and \(n\) and any group element \(g\), we have \(g^{m}g{n} = g^{m+n}\) and \((g^{m})^{n} = g^{mn}\).\index{notation} Although expressions like \(g^{mn}\) and \((g^{m})^{n}\) in groups look similar to the rules for real number exponents but they follow the same laws only when working with a single group element. the laws of  exponents fail to hold for expressions involving two group elements. Thus, for groups in general, \((ab)^{n} \neq a^{n}b^{n}\).
+    
+            \vspace{0.5cm}
+    
+            The important thing about the existence of a unique inverse for each group element \(a\) is that for every element \(b\) in the group there is a unique solution in the group of the equations \(ax = b\) and \(xa = b\). Namely,  \(x = a^{-1}b\) in the first case and \(x = ba^{-1}\) in the second case.\index{existence}\index{unique}\index{inverse}
+    
+            \vspace{0.5cm}
+    
+            Also, one must be careful with this notation when dealing with a specific group whose binary operation is addition and is denoted by “\(+\)” In this case, the definitions and group properties expressed in multiplicative notation must be translated to additive notation.
+    
+            \begin{figure}[h]
+                \centering
+                \includegraphics[scale=0.40]{pictures/notation_translation.png}\cite{gallian2017}
+            \end{figure}
+    
+            Although groups do not have the property that  \((ab)^{n} = a^{n}b^{n}\) but there is a simple relationship between \((ab)^{-1}\) and \(a^{-1}\) and \(b^{-1}\)
+    
+            \begin{myTheorem}
+                For group elements \(a\) and \(b\), \((ab)^{-1} = b^{-1}a^{-1}\).(\textbf{Socks-Shoes Property}) 
+            \end{myTheorem}
+            \begin{proof}
+                Since \((ab)(ab)^{-1} = e\) and \((ab)(b^{-1}a^{-1} = a(bb^{-1})a^{-1}) = aea^{-1} = aa^{-1} = e\). We have \((ab)^{-1} = b^{-1}a^{-1}\)
+            \end{proof}
+
+            \subsubsection{Exercises}
+            \begin{enumerate}
+                \item Let \(G\) be a group and let \( H = \{x^{-1} \mid x \in G\} \). Show that \(G = H\) as sets
+                \item Prove that a group \(G\) is Abelian if and only if \((ab)^{-1} = a^{-1}b^{-1}\) for all \(a\) and \(b\) in \(G\).\index{Abelian}
+                \item Prove that in a group \((a^{-1})^{-1} = a\) for all \(a\)
+                \item For any elements \(a\) and \(b\) from a group and any integer \(n\), prove that \((a^{-1}ba)^{n} = a^{-1}b^{n}a\). \cite{fraleigh2003}
+                
+            \end{enumerate}

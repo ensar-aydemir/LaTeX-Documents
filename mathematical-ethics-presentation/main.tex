@@ -1,0 +1,81 @@
+\documentclass[mathserif,serif]{beamer}
+%--------------------------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage{amssymb}
+\usepackage{amsmath}
+%\usepackage{color}
+%\usepackage{graphicx}
+\usepackage{amsfonts}
+%\usepackage{amsthm}
+%\usepackage{dsfont,bm}
+%\usepackage{animate}
+% --- Bibliography (slide-style) ----------------------------------
+\usepackage[backend=biber,style=numeric,sorting=none]{biblatex}
+\addbibresource{references.bib}
+
+% Beamer bibliography görünümü
+\setbeamertemplate{bibliography item}[text]
+\setbeamerfont{bibliography entry author}{size=\footnotesize}
+\setbeamerfont{bibliography entry title}{size=\footnotesize}
+\setbeamerfont{bibliography entry location}{size=\footnotesize}
+\setbeamerfont{bibliography entry note}{size=\footnotesize}
+
+%\usepackage{tikz} 
+%\usepackage{tkz-tab}
+\makeatletter
+\renewcommand\eqref[1]{%
+	\textup{\usebeamercolor[fg]{structure}\tagform@{\ref{#1}}}%
+}
+\makeatother
+%--------------------------------------------------------------------
+\setbeamertemplate{navigation symbols}{}
+\renewcommand{\figurename}{Figure}
+\renewcommand{\tablename}{Table}
+%--------------------------------------------------------------------
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{theorems}[numbered]
+\setbeamersize{text margin left=.5cm,text margin right=.5cm}
+\usefonttheme[onlymath]{serif}
+\usetheme{Boadilla}
+\usecolortheme{beaver}
+\setbeamertemplate{enumerate items}[circle]
+\setbeamertemplate{itemize items}[circle]
+%--------------------------------------------------------------------
+\setbeamertemplate{headline}
+{%
+	\leavevmode%
+	\begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1.125ex]{section in head/foot}%
+		\hbox to .5\paperwidth{\hfil\insertsectionhead\hfil}
+	\end{beamercolorbox}%
+	\begin{beamercolorbox}[wd=.5\paperwidth,ht=2.5ex,dp=1.125ex]{subsection in head/foot}%
+		\hbox to .5\paperwidth{\hfil\insertsubsectionhead\hfil}
+	\end{beamercolorbox}%
+	%	\vspace{.75ex}
+}
+%--------------------------------------------------------------------
+\setbeamertemplate{footline}
+{
+	\leavevmode%
+	\hbox{%
+		\begin{beamercolorbox}[wd=.47\paperwidth,ht=2.25ex,dp=1ex,center]{author in head/foot}%
+			\usebeamerfont{author in head/foot}\insertshortauthor
+		\end{beamercolorbox}%
+		\begin{beamercolorbox}[wd=.43\paperwidth,ht=2.25ex,dp=1ex,center]{title in head/foot}%
+			\usebeamerfont{title in head/foot}\insertshorttitle\hspace*{3em}
+	\end{beamercolorbox}%
+	\begin{beamercolorbox}[wd=.10\paperwidth,ht=2.25ex,dp=1ex,center]{author in head/foot}%
+	\usebeamerfont{author in head/foot}
+	\insertframenumber{} / \inserttotalframenumber\hspace*{1ex}
+\end{beamercolorbox}}%
+	\vskip0pt%
+}
+%--------------------------------------------------------------------
+\date{}
+\title{MAT 3062 Professional Values and Ethics in Mathematics}% \hspace{4cm} \insertframenumber /\inserttotalframenumber
+\author{\textsc{2023283069 Ensar Aydemir}}
+
+\begin{document}
+	\frame{\titlepage}
+	\input{section1}
+    \input{references}
+\end{document}

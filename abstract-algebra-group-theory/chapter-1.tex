@@ -1,0 +1,76 @@
+\chapter{Definiton and Examples of Group}
+    \section{What is a Group}
+        \subsection{Binary Operation and Definition of Group}
+        \begin{myDef}
+            Let \(G\) be a set. A \textbf{binary operation} on \(G\) is a function that assigns each ordered pair of elements of \(G\) to an element of \(G\).
+        \end{myDef}
+        
+    \vspace{0.5cm}
+        
+        A binary operation on a set \(G\) is simply a method (or formula) by which the members of an ordered pair of \(G\) combine to yield a new member of \(G\). This condition is called closure.\index{closure} The most familiar binary operations are ordinary addition, subtraction, and multiplication of integers. The division of integers is not a binary operation on integers because an integer divided by an integer need not be an integer.
+
+    \vspace{0.5cm}
+
+        \begin{myDef}
+            Definition of Group: Let \(G\) be a set together with a binary operation (usually called multiplication) that assigns to each ordered pair \((a, b)\) of elements of \(G\) an element in \(G\) denoted by \(ab\). We say that \(G\) is a group under this operation if the following three properties are satisfied.
+        \begin{enumerate}
+            \item Associativity: The operation is associative; that is, \((ab)c = a(bc)\) for all \(a, b, c\) in \(G\).\index{associative}
+            \item Identity: There is an element \(e\) (called the \textit{identity}) in \(G\) such that \(ae = ea = a\) for all \(a\) in \(G\).\index{identity}
+            \item Inverses: For each element \(a\) in \(G\), there is an element \(b\) in \(G\) (called an \textit{inverse} of \(a\)) such that \( ab = ba = e\).\index{inverse}
+        \end{enumerate}
+        \end{myDef}
+        
+      \vspace{0.5cm}
+
+        In other words, a group is a set together with an associative operation such that there is an identity, every element has an inverse, and any pair of elements can be combined without going outside the set. Verify closure when testing for a group. Notice that if \(a\) is the inverse of \(b\), then \(b\) is the inverse of \(a\). If a group has the property that \( ab = ba \) for every pair of elements \(a\) and \(b\), we say that the group is Abelian. A group is non-Abelian if there is some pair of elements \(a\) and \(b\) for which \( ab \neq ba \). When encountering a particular group for the first time, one should determine whether or not it is Abelian.\index{Abelian}\index{non-Abelian}
+        
+            \subsubsection{Examples of Group}
+            \begin{myExample}
+                The set of integers \(Z\), the set of rational numbers \(Q\), and the set of real numbers \(R\) are all groups under ordinary addition. In each case, the identity is \(0\) and the inverse of \(a\) is \(-a\).
+            \end{myExample}
+    
+            \begin{myExample}
+                The set of integers under ordinary multiplication is not a group. Since the number \(1\) is the identity, property \(3\) fails. For example, there is no integer \(b\) such that \(5b = 1\). 
+            \end{myExample}
+    
+            \begin{myExample}
+                The set \(Z_{n} = {0, 1,..., n-1 }\) for \(n \ge 1\) is a group under addition modulo \(n\). For any \(j > 0\) in \(Z_{n}\), the inverse of \(j\) is \(n-j\). This group is usually referred to as the group of integers modulo n.
+            \end{myExample}
+
+        \begin{figure}[h]
+            \centering
+            \includegraphics[scale=0.40]{pictures/summary_of_group_examples.png}
+            \caption{Summary of Group Examples\cite{gallian2017}}
+        \end{figure}
+
+            \subsubsection{Exercises}
+            \begin{enumerate}
+                \item Which of the following binary operations are closed?\index{closed}
+                    \begin{enumerate}
+                        \item subtraction of positive integers
+                        \item division of nonzero integers
+                        \item function composition of polynomials with real coefficients
+                        \item multiplication of \(2 \times 2\) matrices with integer entries
+                        \item exponentiation of integers
+                    \end{enumerate}
+                \item Which of the following binary operations are associative?\index{associative}
+                    \begin{enumerate}
+                        \item subtraction of integers
+                        \item division of nonzero rationals
+                        \item function composition of polynomials with real coefficients
+                        \item multiplication of \(2 \times 2\) matrices with integer entries
+                        \item exponentiation of integers
+                    \end{enumerate}
+                \item Which of the following binary operations are commutative?\index{commutative}
+                    \begin{enumerate}
+                        \item subtraction of integers
+                        \item division of nonzero real numbers
+                        \item function composition of polynomials with real coefficients
+                        \item multiplication of \(2 \times 2\) matrices with integer entries
+                        \item exponentiation of integers
+                    \end{enumerate}
+                \item Give two reasons why the set of odd integers under addition is not a group?
+            \end{enumerate}
+
+
+            

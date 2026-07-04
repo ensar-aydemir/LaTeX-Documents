@@ -1,0 +1,57 @@
+\documentclass[]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{amsfonts, amsmath, amssymb, amsthm}
+\usepackage{color}
+
+\usepackage{geometry}
+\geometry{
+left=2.5cm,
+top=2.5cm,
+right=1cm,
+bottom=2cm
+}
+
+%----------------------------------
+
+\newtheorem{myExample}{\color{blue}Example:}
+
+\theoremstyle{remark}
+\newtheorem{myTheorem}{Theorem:}[chapter]
+
+\theoremstyle{definition}
+\newtheorem{myDef}{Definition:}[chapter]
+
+\usepackage{makeidx}
+\makeindex
+
+%-----------------------------
+
+
+\author{Ensar Aydemir}
+\title{The Fundamental Principles of Group Theory}
+
+\begin{document} 
+    \maketitle
+    
+    \tableofcontents
+    
+    \input{chapter-1}
+    
+    \input{chapter-2}
+
+    \input{chapter-3}
+
+    \printindex
+
+
+    \listoffigures
+    \listoftables
+    \bibliographystyle{apalike}   
+    \bibliography{bibliography}  
+
+
+    
+    
+\end{document}
